@@ -9,7 +9,7 @@ public class Main {
     public static void main(String[] args) {
         String url = "jdbc:postgresql://localhost:5432/essaiedb";
         String user = "postgres";
-        String password = "Marinah3321";
+        String password = "";
 
         try {
             Connection connexion = DriverManager.getConnection(url, user, password);
